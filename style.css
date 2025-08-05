@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+@font-face {
+    font-family: Norse-Bold;
+    src: url(fonts/Norse-Bold.otf);
+}
+.pageContainer{
+    display: flex;
+    flex: 1;
+    height: 100vh;
+}
+.imgContainer{
+    position: relative;
+    width: 30%;
+    height: 100vh;
+}
+.firstImg{
+    display: block;
+    height: 100vh;
+    width: 100%;
+}
+.logoPanel{
+    
+    position: absolute;
+    background-color: black;
+    top:200px;
+    height: 180px;
+    width: 698px;
+    opacity: 0.4;
+}
+
+
+.logoContainer{
+    display: flex;
+     flex: 1;
+    position:absolute;
+    left: 180px;
+    top: 210px;
+    align-items: center;
+}
+h1{
+   
+    font-family: Norse-Bold;
+    font-weight: 900;
+    font-size:100px ;
+    color: white;
+   
+
+}
+.logoImg{
+    height: 150px;
+}
+.formSection{
+    display: flex;
+    flex-direction: column;
+    background-color: whitesmoke;
+    width: 70%;
+  
+}
+.descriptionContainer{
+    
+   margin: 500px;
+   
+}
+.firstPar,
+.secondPar{
+ margin-top: 150px;
+ margin-left: 40px ;
+width: 50ch;
+font-size: 23px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight:bold;
+text-align: justify;
+
+
+
+}
+.secondPar{
+margin-top: 25px;
+}
+form{
+     background-color: white;
+    box-shadow: 0 8px 8px #DDDEDE;
+    padding: 30px;
+    padding-left:30px ;
+   margin-top: 90px;
+}
+h2{
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+.input-container{
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1;
+    gap: 60px;
+    max-width: 50%;
+
+  
+}
+.inputCard{
+    display: flex;
+    flex-direction: column;
+    text-transform:uppercase;
+    font-size: 15px;
+}
+input{
+    line-height: 1.8;
+    width: 225px;
+    border: 1px solid #E5E7EB;
+    border-radius: 5px;
+}
+input:focus{
+      border: 2px solid blue;
+      box-shadow: 0 8px 8px #DDDEDE;
+}
+input[type="password"]:invalid{
+    border: 1px solid red;
+}
+button{
+    margin-top: 25px;
+    margin-left: 50px;
+    width: 200px;
+    height: 45px;
+    color: white;
+    background-color: #596D48;
+    border-radius: 5px;
+    font-weight: 800;
+    font-size: 17px;
+    border: none;
+}
+
+.loginText{
+    font-size: 19px;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+.loginLink{
+    text-decoration: none;
+    color: #596D48;
+    font-weight: 700;
+}
